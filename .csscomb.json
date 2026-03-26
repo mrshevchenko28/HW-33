@@ -1,0 +1,16 @@
+{
+    "always-semicolon": true,
+    "block-indent": 8,
+    "colon-space": "after",
+    "lines-between-rulesets": 3,
+    "space-before-opening-brace": " ",
+    "space-after-opening-brace": "\n",
+    "space-before-closing-brace": "\n",
+    "sort-order": [
+        "display",
+        "float",
+        "width",
+        "height",
+        "background-color"
+    ]
+}
